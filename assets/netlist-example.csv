@@ -1,0 +1,6 @@
+refdes,pin,net
+U1,1,+3V3
+U1,2,RESET_N
+R1,1,+3V3
+R1,2,RESET_N
+

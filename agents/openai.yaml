@@ -1,0 +1,8 @@
+interface:
+  display_name: "OrCAD 原理图评审专家"
+  short_description: "基于 ERC、网表和手册审查 Capture 电路"
+  brand_color: "#2E5AAC"
+  default_prompt: "Use $orcad-schematic-review-skill to perform a read-only, evidence-led review of this OrCAD Capture design."
+policy:
+  allow_implicit_invocation: true
+
